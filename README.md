@@ -1,16 +1,95 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**ahmedbassuni61/ahmedbassuni61** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Ahmed Bassuni
 
-Here are some ideas to get you started:
+**AI & Machine Learning Engineer · Computer Vision · Agentic Workflows**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-bassuni-793226311/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ahmedbassuni61)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/ahmedbassuni)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ahmedbassuni61@gmail.com)
+
+</div>
+
+---
+
+## About Me
+
+I'm an AI Engineer and a Communication and Electronics Engineering student at Alexandria University. My work focuses heavily on **Computer Vision**, **Machine Learning**, and deploying intelligent systems. I am passionate about optimizing deep learning backbones, evaluating neural network loss functions, and building automated agent workflows using RAG and vector databases.
+
+- 🔭 Currently building a **3D haptic virtual reality simulation** for dental procedures with real-time force-feedback systems.
+- 🌱 Deepening expertise in **AI agent orchestration (LangGraph)**, **Vector Databases**, **MCP (Model Context Protocol)**, and end-to-end **RAG** pipelines.
+- 🏆 Recently secured 3rd place as an AI engineer in the **Unmanned Ground Vehicle Competition** and 8th place in the **Artificial Intelligence Competition** with the Mind Cloud team.
+- 📫 Open to collaborating on **intelligent agents**, **vision models**, and **open-source AI applications**.
+
+---
+
+## Skills & Tech Stack
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+
+**AI / ML & Computer Vision**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![PyTorch Lightning](https://img.shields.io/badge/PyTorch_Lightning-792EE5?style=flat-square&logo=pytorchlightning&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Weights & Biases](https://img.shields.io/badge/W&B-FFBE00?style=flat-square&logo=weightsandbiases&logoColor=white)
+
+**LLMs, Agents & RAG**
+
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-000000?style=flat-square)
+![Vector Databases](https://img.shields.io/badge/Vector_Databases-FF4B4B?style=flat-square)
+
+**Data, Backend & UI**
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square&logo=matplotlib&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-FF4B4B?style=flat-square)
+
+**Infrastructure, DevOps & Tools**
+
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+---
+
+## Featured Projects
+
+### 🤖 Unmanned Ground Vehicle (UGV) Tracking System
+Deployed lightweight object detection and single object tracking models directly onto a rover. Managed the hardware-software communication loops to ensure real-time responsiveness on edge hardware, securing a 3rd place finish in competition. 
+
+`Computer Vision` `Single Object Tracking` `Edge Deployment` `Robotics`
+
+---
+
+### 🧠 Automated OCR & Agent Pipeline
+Engineered an automated document processing workflow integrating PaddleOCR for text extraction and LangGraph for AI agent orchestration and routing. Utilized vector databases for efficient context retrieval and RAG integration.
+
+`LangGraph` `PaddleOCR` `Vector Databases` `RAG` `Python` `AI Agents`
+
+---
+
+### 🦷 3D Haptic VR Dental Simulation
+A graduation project focused on simulating dental procedures in virtual reality. Engineered the processing of 3D tooth meshes and integrated real-time force-feedback systems to create a highly immersive and tactile training environment.
+
+`Virtual Reality` `Haptics` `Mechatronics` `3D Mesh Processing`
+
+---
+
+<div align="center">
+
+*Thanks for visiting — feel free to explore my repos or reach out to collaborate!*
+
+</div>
