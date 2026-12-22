@@ -18,7 +18,7 @@
 I'm an AI Engineer and a Communication and Electronics Engineering student at Alexandria University. My work focuses heavily on **Computer Vision**, **Machine Learning**, and deploying intelligent systems. I am passionate about optimizing deep learning backbones, evaluating neural network loss functions, and building automated agent workflows using RAG and vector databases.
 
 - 🔭 Currently building [**Dental AI 3D Simulator**](https://github.com/ahmedbassuni61/Dental-AI-3D-Simulator) — an end-to-end 2D clinical diagnostics and 3-layer 3D dental digital twin pipeline powering a **3D haptic VR dental simulation**.
-- 🌱 Deepening expertise in **AI agent orchestration (LangGraph)**, **Vector Databases**, **MCP (Model Context Protocol)**, and end-to-end **RAG** pipelines.
+- 🌱 Deepening expertise in **AI agent orchestration (LangGraph)**, **Vector Databases**, **MCP (Model Context Protocol)**, and end-to-end **RAG** pipelines — showcased in [**College Assistant AI (WhatsApp Bot)**](https://github.com/ahmedbassuni61/WhatsApp-Bot).
 - 🏆 Recently secured 3rd place as an AI engineer in the **Unmanned Ground Vehicle Competition** and 8th place in the **Artificial Intelligence Competition** with the Mind Cloud team.
 - 📫 Open to collaborating on **intelligent agents**, **vision models**, and **open-source AI applications**.
 
