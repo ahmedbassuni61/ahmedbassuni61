@@ -74,6 +74,13 @@ Graduation project combining 2D intraoral diagnostics, 3-layer 3D dental digital
 
 ---
 
+### 💬 [College Assistant AI (WhatsApp Bot)](https://github.com/ahmedbassuni61/WhatsApp-Bot)
+An agentic, multimodal WhatsApp assistant built with a 5-node **LangGraph** StateGraph and an adversarial reflection loop. Parses Arabic/English university timetable images directly into a shared **Google Calendar**, dynamically explores and searches **Google Drive** course folders, and runs on a zero-cost **Gemini + Groq** multi-LLM router inside Docker with Evolution API v2.
+
+`LangGraph` `FastAPI` `Gemini` `Groq` `Google Calendar & Drive APIs` `ChromaDB` `Docker`
+
+---
+
 ### 🤖 Unmanned Ground Vehicle (UGV) Tracking System
 Deployed lightweight object detection and single object tracking models directly onto a rover. Managed the hardware-software communication loops to ensure real-time responsiveness on edge hardware, securing a 3rd place finish in competition. 
 
