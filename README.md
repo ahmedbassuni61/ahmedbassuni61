@@ -17,7 +17,7 @@
 
 I'm an AI Engineer and a Communication and Electronics Engineering student at Alexandria University. My work focuses heavily on **Computer Vision**, **Machine Learning**, and deploying intelligent systems. I am passionate about optimizing deep learning backbones, evaluating neural network loss functions, and building automated agent workflows using RAG and vector databases.
 
-- 🔭 Currently building a **3D haptic virtual reality simulation** for dental procedures with real-time force-feedback systems.
+- 🔭 Currently building [**Dental AI 3D Simulator**](https://github.com/ahmedbassuni61/Dental-AI-3D-Simulator) — an end-to-end 2D clinical diagnostics and 3-layer 3D dental digital twin pipeline powering a **3D haptic VR dental simulation**.
 - 🌱 Deepening expertise in **AI agent orchestration (LangGraph)**, **Vector Databases**, **MCP (Model Context Protocol)**, and end-to-end **RAG** pipelines.
 - 🏆 Recently secured 3rd place as an AI engineer in the **Unmanned Ground Vehicle Competition** and 8th place in the **Artificial Intelligence Competition** with the Mind Cloud team.
 - 📫 Open to collaborating on **intelligent agents**, **vision models**, and **open-source AI applications**.
@@ -66,6 +66,13 @@ I'm an AI Engineer and a Communication and Electronics Engineering student at Al
 ---
 
 ## Featured Projects
+
+### 🦷 [Dental AI 3D Simulator](https://github.com/ahmedbassuni61/Dental-AI-3D-Simulator)
+An end-to-end 2D intraoral diagnostics and 3-layer 3D dental digital twin simulator. Combines a **Unified 32-Class YOLO26m MoLoRA** tooth detector (**94.62% Mean DSC** across all views), **MobileSAM** segmentation, and **DINOv3-Base** caries detection with a 3D reconstruction pipeline (**3DTeethSAM**, **3DTeethLand** 6-class landmarks, and smooth **ToothFairy3** root/dentin/pulp fusion) inside an interactive Gradio app exporting Unity-ready 3D meshes. ([Model Weights on Hugging Face](https://huggingface.co/ahmedbassuni61/DinoDental))
+
+`PyTorch` `YOLO26m MoLoRA` `MobileSAM` `DINOv3` `3D Mesh Processing` `Gradio` `Unity`
+
+---
 
 ### 🤖 Unmanned Ground Vehicle (UGV) Tracking System
 Deployed lightweight object detection and single object tracking models directly onto a rover. Managed the hardware-software communication loops to ensure real-time responsiveness on edge hardware, securing a 3rd place finish in competition. 
