@@ -68,9 +68,9 @@ I'm an AI Engineer and a Communication and Electronics Engineering student at Al
 ## Featured Projects
 
 ### 🦷 [Dental AI 3D Simulator](https://github.com/ahmedbassuni61/Dental-AI-3D-Simulator)
-An end-to-end 2D intraoral diagnostics and 3-layer 3D dental digital twin simulator. Combines a **Unified 32-Class YOLO26m MoLoRA** tooth detector (**94.62% Mean DSC** across all views), **MobileSAM** segmentation, and **DINOv3-Base** caries detection with a 3D reconstruction pipeline (**3DTeethSAM**, **3DTeethLand** 6-class landmarks, and smooth **ToothFairy3** root/dentin/pulp fusion) inside an interactive Gradio app exporting Unity-ready 3D meshes. ([Model Weights on Hugging Face](https://huggingface.co/ahmedbassuni61/DinoDental))
+Graduation project combining 2D intraoral diagnostics, 3-layer 3D dental digital twin reconstruction, and VR haptic dental simulation. Integrates a **Unified 32-Class YOLO26m MoLoRA** tooth detector (**94.62% Mean DSC**), **MobileSAM** segmentation, and **DINOv3-Base** caries detection with a 3D mesh pipeline (**3DTeethSAM**, **3DTeethLand** 6-class landmarks, and smooth **ToothFairy3** root/dentin/pulp fusion) exporting Unity-ready 3D meshes for real-time force-feedback training. ([Model Weights on Hugging Face](https://huggingface.co/ahmedbassuni61/DinoDental))
 
-`PyTorch` `YOLO26m MoLoRA` `MobileSAM` `DINOv3` `3D Mesh Processing` `Gradio` `Unity`
+`PyTorch` `YOLO26m MoLoRA` `MobileSAM` `DINOv3` `3D Mesh Processing` `Gradio` `Unity` `VR & Haptics`
 
 ---
 
@@ -85,13 +85,6 @@ Deployed lightweight object detection and single object tracking models directly
 Engineered an automated document processing workflow integrating PaddleOCR for text extraction and LangGraph for AI agent orchestration and routing. Utilized vector databases for efficient context retrieval and RAG integration.
 
 `LangGraph` `PaddleOCR` `Vector Databases` `RAG` `Python` `AI Agents`
-
----
-
-### 🦷 3D Haptic VR Dental Simulation
-A graduation project focused on simulating dental procedures in virtual reality. Engineered the processing of 3D tooth meshes and integrated real-time force-feedback systems to create a highly immersive and tactile training environment.
-
-`Virtual Reality` `Haptics` `Mechatronics` `3D Mesh Processing`
 
 ---
 
